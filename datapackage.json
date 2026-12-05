@@ -473,7 +473,14 @@
       "spec": {
         "height": 320,
         "marginLeft": 48,
-        "x": {},
+        "x": {
+          "domain": [
+            "down",
+            "no change",
+            "up 1 group",
+            "up 2 or 3 groups"
+          ]
+        },
         "y": {
           "grid": true,
           "domain": [
