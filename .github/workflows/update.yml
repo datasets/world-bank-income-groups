@@ -1,0 +1,54 @@
+# Refreshes the World Bank income classification: the newest OGHIST workbook from the World Bank Data Catalog and the
+# country API, then rebuilds data/*.csv. The World Bank reclassifies on 1 July and republishes the workbook weeks
+# later, so this runs monthly (6th, UTC) and commits only when the data changed. A new final fiscal year also opens an
+# issue: the README and view text quote specific numbers. The build fails, and nothing is pushed, if the workbook
+# changes shape or disagrees with the API.
+name: update
+on:
+  schedule:
+    - cron: "17 6 6 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install openpyxl
+      - name: Record the latest fiscal year
+        id: before
+        run: echo "fy=$(tail -n +2 data/thresholds.csv | cut -d, -f1 | sort -n | tail -1)" >> "$GITHUB_OUTPUT"
+      - name: Fetch the latest World Bank files
+        run: node scripts/fetch.mjs
+      - name: Build CSVs
+        run: python3 scripts/build.py
+      - name: Commit if the data changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ steps.before.outputs.fy }}
+        run: |
+          if git diff --quiet -- data/; then
+            echo "data unchanged; nothing to commit"
+            exit 0
+          fi
+          after=$(tail -n +2 data/thresholds.csv | cut -d, -f1 | sort -n | tail -1)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/ archive/
+          git commit -m "Update World Bank income classification (fiscal year $after)"
+          git push
+          if [ "$after" != "$BEFORE" ]; then
+            gh issue create --title "New World Bank fiscal year: FY$after (was FY$BEFORE)" \
+              --body "The refresh job rebuilt data/ with a new final year. Update README.md, FACT.md, archive/PROVENANCE.md and the datapackage.json description and view text, rename the income_group_fy<year> column of moves-since-2000-by-economy.csv in datapackage.json, then run the dataset check."
+          fi

@@ -1,0 +1,206 @@
+iso3,economy,income_group_fy2002,income_group_fy2027,groups_moved
+ABW,Aruba,high,high,0
+AFG,Afghanistan,low,low,0
+AGO,Angola,low,lower-middle,1
+ALB,Albania,lower-middle,upper-middle,1
+AND,Andorra,high,high,0
+ARE,United Arab Emirates,high,high,0
+ARG,Argentina,upper-middle,upper-middle,0
+ARM,Armenia,low,upper-middle,2
+ASM,American Samoa,upper-middle,high,1
+ATG,Antigua and Barbuda,upper-middle,high,1
+AUS,Australia,high,high,0
+AUT,Austria,high,high,0
+AZE,Azerbaijan,low,upper-middle,2
+BDI,Burundi,low,low,0
+BEL,Belgium,high,high,0
+BEN,Benin,low,lower-middle,1
+BFA,Burkina Faso,low,low,0
+BGD,Bangladesh,low,lower-middle,1
+BGR,Bulgaria,lower-middle,high,2
+BHR,Bahrain,upper-middle,high,1
+BHS,"Bahamas, The",high,high,0
+BIH,Bosnia and Herzegovina,lower-middle,upper-middle,1
+BLR,Belarus,lower-middle,upper-middle,1
+BLZ,Belize,lower-middle,upper-middle,1
+BMU,Bermuda,high,high,0
+BOL,Bolivia,lower-middle,lower-middle,0
+BRA,Brazil,upper-middle,upper-middle,0
+BRB,Barbados,high,high,0
+BRN,Brunei Darussalam,high,high,0
+BTN,Bhutan,low,lower-middle,1
+BWA,Botswana,upper-middle,upper-middle,0
+CAF,Central African Republic,low,low,0
+CAN,Canada,high,high,0
+CHE,Switzerland,high,high,0
+CHI,Channel Islands,high,high,0
+CHL,Chile,upper-middle,high,1
+CHN,China,lower-middle,upper-middle,1
+CIV,Côte d'Ivoire,low,lower-middle,1
+CMR,Cameroon,low,lower-middle,1
+COD,"Congo, Dem. Rep.",low,low,0
+COG,"Congo, Rep.",low,lower-middle,1
+COL,Colombia,lower-middle,upper-middle,1
+COM,Comoros,low,lower-middle,1
+CPV,Cabo Verde,lower-middle,upper-middle,1
+CRI,Costa Rica,upper-middle,high,1
+CUB,Cuba,lower-middle,upper-middle,1
+CYM,Cayman Islands,high,high,0
+CYP,Cyprus,high,high,0
+CZE,Czechia,upper-middle,high,1
+DEU,Germany,high,high,0
+DJI,Djibouti,lower-middle,lower-middle,0
+DMA,Dominica,upper-middle,upper-middle,0
+DNK,Denmark,high,high,0
+DOM,Dominican Republic,lower-middle,upper-middle,1
+DZA,Algeria,lower-middle,upper-middle,1
+ECU,Ecuador,lower-middle,upper-middle,1
+EGY,"Egypt, Arab Rep.",lower-middle,lower-middle,0
+ERI,Eritrea,low,low,0
+ESP,Spain,high,high,0
+EST,Estonia,upper-middle,high,1
+ETH,Ethiopia,low,low,0
+FIN,Finland,high,high,0
+FJI,Fiji,lower-middle,upper-middle,1
+FRA,France,high,high,0
+FRO,Faeroe Islands,high,high,0
+FSM,"Micronesia, Fed. Sts.",lower-middle,upper-middle,1
+GAB,Gabon,upper-middle,upper-middle,0
+GBR,United Kingdom,high,high,0
+GEO,Georgia,low,upper-middle,2
+GHA,Ghana,low,lower-middle,1
+GIN,Guinea,low,lower-middle,1
+GMB,"Gambia, The",low,low,0
+GNB,Guinea-Bissau,low,low,0
+GNQ,Equatorial Guinea,lower-middle,upper-middle,1
+GRC,Greece,high,high,0
+GRD,Grenada,upper-middle,upper-middle,0
+GRL,Greenland,high,high,0
+GTM,Guatemala,lower-middle,upper-middle,1
+GUM,Guam,high,high,0
+GUY,Guyana,lower-middle,high,2
+HKG,"Hong Kong SAR, China",high,high,0
+HND,Honduras,lower-middle,lower-middle,0
+HRV,Croatia,upper-middle,high,1
+HTI,Haiti,low,lower-middle,1
+HUN,Hungary,upper-middle,high,1
+IDN,Indonesia,low,upper-middle,2
+IMN,Isle of Man,upper-middle,high,1
+IND,India,low,lower-middle,1
+IRL,Ireland,high,high,0
+IRN,"Iran, Islamic Rep.",lower-middle,upper-middle,1
+IRQ,Iraq,lower-middle,upper-middle,1
+ISL,Iceland,high,high,0
+ISR,Israel,high,high,0
+ITA,Italy,high,high,0
+JAM,Jamaica,lower-middle,upper-middle,1
+JOR,Jordan,lower-middle,upper-middle,1
+JPN,Japan,high,high,0
+KAZ,Kazakhstan,lower-middle,upper-middle,1
+KEN,Kenya,low,lower-middle,1
+KGZ,Kyrgyz Republic,low,lower-middle,1
+KHM,Cambodia,low,lower-middle,1
+KIR,Kiribati,lower-middle,lower-middle,0
+KNA,St. Kitts and Nevis,upper-middle,high,1
+KOR,"Korea, Rep.",upper-middle,high,1
+KWT,Kuwait,high,high,0
+LAO,Lao PDR,low,lower-middle,1
+LBN,Lebanon,upper-middle,lower-middle,-1
+LBR,Liberia,low,low,0
+LBY,Libya,upper-middle,upper-middle,0
+LCA,St. Lucia,upper-middle,upper-middle,0
+LIE,Liechtenstein,high,high,0
+LKA,Sri Lanka,lower-middle,upper-middle,1
+LSO,Lesotho,low,lower-middle,1
+LTU,Lithuania,lower-middle,high,2
+LUX,Luxembourg,high,high,0
+LVA,Latvia,lower-middle,high,2
+MAC,"Macao SAR, China",high,high,0
+MAR,Morocco,lower-middle,lower-middle,0
+MCO,Monaco,high,high,0
+MDA,Moldova,low,upper-middle,2
+MDG,Madagascar,low,low,0
+MDV,Maldives,lower-middle,upper-middle,1
+MEX,Mexico,upper-middle,upper-middle,0
+MHL,Marshall Islands,lower-middle,upper-middle,1
+MKD,North Macedonia,lower-middle,upper-middle,1
+MLI,Mali,low,low,0
+MLT,Malta,high,high,0
+MMR,Myanmar,low,lower-middle,1
+MNG,Mongolia,low,upper-middle,2
+MNP,Northern Mariana Islands,high,high,0
+MOZ,Mozambique,low,low,0
+MRT,Mauritania,low,lower-middle,1
+MUS,Mauritius,upper-middle,upper-middle,0
+MWI,Malawi,low,low,0
+MYS,Malaysia,upper-middle,upper-middle,0
+NAM,Namibia,lower-middle,lower-middle,0
+NCL,New Caledonia,high,high,0
+NER,Niger,low,low,0
+NGA,Nigeria,low,lower-middle,1
+NIC,Nicaragua,low,lower-middle,1
+NLD,Netherlands,high,high,0
+NOR,Norway,high,high,0
+NPL,Nepal,low,lower-middle,1
+NZL,New Zealand,high,high,0
+OMN,Oman,upper-middle,high,1
+PAK,Pakistan,low,lower-middle,1
+PAN,Panama,upper-middle,high,1
+PER,Peru,lower-middle,upper-middle,1
+PHL,Philippines,lower-middle,upper-middle,1
+PLW,Palau,upper-middle,high,1
+PNG,Papua New Guinea,lower-middle,lower-middle,0
+POL,Poland,upper-middle,high,1
+PRI,Puerto Rico (U.S.),upper-middle,high,1
+PRK,"Korea, Dem. Rep.",low,low,0
+PRT,Portugal,high,high,0
+PRY,Paraguay,lower-middle,upper-middle,1
+PSE,West Bank and Gaza,lower-middle,lower-middle,0
+PYF,French Polynesia,high,high,0
+QAT,Qatar,high,high,0
+ROU,Romania,lower-middle,high,2
+RUS,Russian Federation,lower-middle,high,2
+RWA,Rwanda,low,low,0
+SAU,Saudi Arabia,upper-middle,high,1
+SDN,Sudan,low,low,0
+SEN,Senegal,low,lower-middle,1
+SGP,Singapore,high,high,0
+SLB,Solomon Islands,low,lower-middle,1
+SLE,Sierra Leone,low,low,0
+SLV,El Salvador,lower-middle,upper-middle,1
+SMR,San Marino,high,high,0
+SOM,"Somalia, Fed. Rep.",low,low,0
+STP,São Tomé and Príncipe,low,lower-middle,1
+SUR,Suriname,lower-middle,upper-middle,1
+SVK,Slovak Republic,upper-middle,high,1
+SVN,Slovenia,high,high,0
+SWE,Sweden,high,high,0
+SWZ,Eswatini,lower-middle,lower-middle,0
+SYC,Seychelles,upper-middle,high,1
+SYR,Syrian Arab Republic,lower-middle,low,-1
+TCD,Chad,low,low,0
+TGO,Togo,low,lower-middle,1
+THA,Thailand,lower-middle,upper-middle,1
+TJK,Tajikistan,low,lower-middle,1
+TKM,Turkmenistan,lower-middle,upper-middle,1
+TON,Tonga,lower-middle,upper-middle,1
+TTO,Trinidad and Tobago,upper-middle,high,1
+TUN,Tunisia,lower-middle,lower-middle,0
+TUR,Türkiye,upper-middle,upper-middle,0
+TWN,"Taiwan, China",high,high,0
+TZA,Tanzania,low,lower-middle,1
+UGA,Uganda,low,low,0
+UKR,Ukraine,low,upper-middle,2
+URY,Uruguay,upper-middle,high,1
+USA,United States,high,high,0
+UZB,Uzbekistan,low,lower-middle,1
+VCT,St. Vincent and the Grenadines,lower-middle,upper-middle,1
+VEN,"Venezuela, RB",upper-middle,lower-middle,-1
+VIR,Virgin Islands (U.S.),high,high,0
+VNM,Viet Nam,low,upper-middle,2
+VUT,Vanuatu,lower-middle,lower-middle,0
+WSM,Samoa,lower-middle,upper-middle,1
+YEM,"Yemen, Rep.",low,low,0
+ZAF,South Africa,upper-middle,upper-middle,0
+ZMB,Zambia,low,lower-middle,1
+ZWE,Zimbabwe,low,lower-middle,1

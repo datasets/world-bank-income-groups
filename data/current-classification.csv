@@ -1,0 +1,218 @@
+iso3,economy,region,income_group,lending_category
+ABW,Aruba,Latin America & Caribbean,high,Not classified
+AFG,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",low,IDA
+AGO,Angola,Sub-Saharan Africa,lower-middle,IBRD
+ALB,Albania,Europe & Central Asia,upper-middle,IBRD
+AND,Andorra,Europe & Central Asia,high,Not classified
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",high,Not classified
+ARG,Argentina,Latin America & Caribbean,upper-middle,IBRD
+ARM,Armenia,Europe & Central Asia,upper-middle,IBRD
+ASM,American Samoa,East Asia & Pacific,high,Not classified
+ATG,Antigua and Barbuda,Latin America & Caribbean,high,IBRD
+AUS,Australia,East Asia & Pacific,high,Not classified
+AUT,Austria,Europe & Central Asia,high,Not classified
+AZE,Azerbaijan,Europe & Central Asia,upper-middle,IBRD
+BDI,Burundi,Sub-Saharan Africa,low,IDA
+BEL,Belgium,Europe & Central Asia,high,Not classified
+BEN,Benin,Sub-Saharan Africa,lower-middle,IDA
+BFA,Burkina Faso,Sub-Saharan Africa,low,IDA
+BGD,Bangladesh,South Asia,lower-middle,IDA
+BGR,Bulgaria,Europe & Central Asia,high,IBRD
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",high,Not classified
+BHS,"Bahamas, The",Latin America & Caribbean,high,Not classified
+BIH,Bosnia and Herzegovina,Europe & Central Asia,upper-middle,IBRD
+BLR,Belarus,Europe & Central Asia,upper-middle,IBRD
+BLZ,Belize,Latin America & Caribbean,upper-middle,Blend
+BMU,Bermuda,North America,high,Not classified
+BOL,Bolivia,Latin America & Caribbean,lower-middle,IBRD
+BRA,Brazil,Latin America & Caribbean,upper-middle,IBRD
+BRB,Barbados,Latin America & Caribbean,high,IBRD
+BRN,Brunei Darussalam,East Asia & Pacific,high,Not classified
+BTN,Bhutan,South Asia,lower-middle,IDA
+BWA,Botswana,Sub-Saharan Africa,upper-middle,IBRD
+CAF,Central African Republic,Sub-Saharan Africa,low,IDA
+CAN,Canada,North America,high,Not classified
+CHE,Switzerland,Europe & Central Asia,high,Not classified
+CHI,Channel Islands,Europe & Central Asia,high,Not classified
+CHL,Chile,Latin America & Caribbean,high,IBRD
+CHN,China,East Asia & Pacific,upper-middle,IBRD
+CIV,Cote d'Ivoire,Sub-Saharan Africa,lower-middle,Blend
+CMR,Cameroon,Sub-Saharan Africa,lower-middle,Blend
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,low,IDA
+COG,"Congo, Rep.",Sub-Saharan Africa,lower-middle,Blend
+COL,Colombia,Latin America & Caribbean,upper-middle,IBRD
+COM,Comoros,Sub-Saharan Africa,lower-middle,IDA
+CPV,Cabo Verde,Sub-Saharan Africa,upper-middle,Blend
+CRI,Costa Rica,Latin America & Caribbean,high,IBRD
+CUB,Cuba,Latin America & Caribbean,upper-middle,Not classified
+CUW,Curacao,Latin America & Caribbean,high,Not classified
+CYM,Cayman Islands,Latin America & Caribbean,high,Not classified
+CYP,Cyprus,Europe & Central Asia,high,Not classified
+CZE,Czechia,Europe & Central Asia,high,Not classified
+DEU,Germany,Europe & Central Asia,high,Not classified
+DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",lower-middle,IDA
+DMA,Dominica,Latin America & Caribbean,upper-middle,Blend
+DNK,Denmark,Europe & Central Asia,high,Not classified
+DOM,Dominican Republic,Latin America & Caribbean,upper-middle,IBRD
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",upper-middle,IBRD
+ECU,Ecuador,Latin America & Caribbean,upper-middle,IBRD
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",lower-middle,IBRD
+ERI,Eritrea,Sub-Saharan Africa,low,IDA
+ESP,Spain,Europe & Central Asia,high,Not classified
+EST,Estonia,Europe & Central Asia,high,Not classified
+ETH,Ethiopia,Sub-Saharan Africa,low,IDA
+FIN,Finland,Europe & Central Asia,high,Not classified
+FJI,Fiji,East Asia & Pacific,upper-middle,Blend
+FRA,France,Europe & Central Asia,high,Not classified
+FRO,Faroe Islands,Europe & Central Asia,high,Not classified
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,upper-middle,IDA
+GAB,Gabon,Sub-Saharan Africa,upper-middle,IBRD
+GBR,United Kingdom,Europe & Central Asia,high,Not classified
+GEO,Georgia,Europe & Central Asia,upper-middle,IBRD
+GHA,Ghana,Sub-Saharan Africa,lower-middle,IDA
+GIB,Gibraltar,Europe & Central Asia,high,Not classified
+GIN,Guinea,Sub-Saharan Africa,lower-middle,IDA
+GMB,"Gambia, The",Sub-Saharan Africa,low,IDA
+GNB,Guinea-Bissau,Sub-Saharan Africa,low,IDA
+GNQ,Equatorial Guinea,Sub-Saharan Africa,upper-middle,IBRD
+GRC,Greece,Europe & Central Asia,high,Not classified
+GRD,Grenada,Latin America & Caribbean,upper-middle,Blend
+GRL,Greenland,Europe & Central Asia,high,Not classified
+GTM,Guatemala,Latin America & Caribbean,upper-middle,IBRD
+GUM,Guam,East Asia & Pacific,high,Not classified
+GUY,Guyana,Latin America & Caribbean,high,IDA
+HKG,"Hong Kong SAR, China",East Asia & Pacific,high,Not classified
+HND,Honduras,Latin America & Caribbean,lower-middle,IDA
+HRV,Croatia,Europe & Central Asia,high,IBRD
+HTI,Haiti,Latin America & Caribbean,lower-middle,IDA
+HUN,Hungary,Europe & Central Asia,high,Not classified
+IDN,Indonesia,East Asia & Pacific,upper-middle,IBRD
+IMN,Isle of Man,Europe & Central Asia,high,Not classified
+IND,India,South Asia,lower-middle,IBRD
+IRL,Ireland,Europe & Central Asia,high,Not classified
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",upper-middle,IBRD
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",upper-middle,IBRD
+ISL,Iceland,Europe & Central Asia,high,Not classified
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",high,Not classified
+ITA,Italy,Europe & Central Asia,high,Not classified
+JAM,Jamaica,Latin America & Caribbean,upper-middle,IBRD
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",upper-middle,IBRD
+JPN,Japan,East Asia & Pacific,high,Not classified
+KAZ,Kazakhstan,Europe & Central Asia,upper-middle,IBRD
+KEN,Kenya,Sub-Saharan Africa,lower-middle,Blend
+KGZ,Kyrgyz Republic,Europe & Central Asia,lower-middle,IDA
+KHM,Cambodia,East Asia & Pacific,lower-middle,IDA
+KIR,Kiribati,East Asia & Pacific,lower-middle,IDA
+KNA,St. Kitts and Nevis,Latin America & Caribbean,high,IBRD
+KOR,"Korea, Rep.",East Asia & Pacific,high,Not classified
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",high,Not classified
+LAO,Lao PDR,East Asia & Pacific,lower-middle,IDA
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",lower-middle,IBRD
+LBR,Liberia,Sub-Saharan Africa,low,IDA
+LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",upper-middle,IBRD
+LCA,St. Lucia,Latin America & Caribbean,upper-middle,Blend
+LIE,Liechtenstein,Europe & Central Asia,high,Not classified
+LKA,Sri Lanka,South Asia,upper-middle,IDA
+LSO,Lesotho,Sub-Saharan Africa,lower-middle,IDA
+LTU,Lithuania,Europe & Central Asia,high,Not classified
+LUX,Luxembourg,Europe & Central Asia,high,Not classified
+LVA,Latvia,Europe & Central Asia,high,Not classified
+MAC,"Macao SAR, China",East Asia & Pacific,high,Not classified
+MAF,St. Martin (French part),Latin America & Caribbean,high,Not classified
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",lower-middle,IBRD
+MCO,Monaco,Europe & Central Asia,high,Not classified
+MDA,Moldova,Europe & Central Asia,upper-middle,IBRD
+MDG,Madagascar,Sub-Saharan Africa,low,IDA
+MDV,Maldives,South Asia,upper-middle,IDA
+MEX,Mexico,Latin America & Caribbean,upper-middle,IBRD
+MHL,Marshall Islands,East Asia & Pacific,upper-middle,IDA
+MKD,North Macedonia,Europe & Central Asia,upper-middle,IBRD
+MLI,Mali,Sub-Saharan Africa,low,IDA
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",high,Not classified
+MMR,Myanmar,East Asia & Pacific,lower-middle,IDA
+MNE,Montenegro,Europe & Central Asia,upper-middle,IBRD
+MNG,Mongolia,East Asia & Pacific,upper-middle,IBRD
+MNP,Northern Mariana Islands,East Asia & Pacific,high,Not classified
+MOZ,Mozambique,Sub-Saharan Africa,low,IDA
+MRT,Mauritania,Sub-Saharan Africa,lower-middle,IDA
+MUS,Mauritius,Sub-Saharan Africa,upper-middle,IBRD
+MWI,Malawi,Sub-Saharan Africa,low,IDA
+MYS,Malaysia,East Asia & Pacific,upper-middle,IBRD
+NAM,Namibia,Sub-Saharan Africa,lower-middle,IBRD
+NCL,New Caledonia,East Asia & Pacific,high,Not classified
+NER,Niger,Sub-Saharan Africa,low,IDA
+NGA,Nigeria,Sub-Saharan Africa,lower-middle,Blend
+NIC,Nicaragua,Latin America & Caribbean,lower-middle,IDA
+NLD,Netherlands,Europe & Central Asia,high,Not classified
+NOR,Norway,Europe & Central Asia,high,Not classified
+NPL,Nepal,South Asia,lower-middle,IDA
+NRU,Naoero,East Asia & Pacific,high,IBRD
+NZL,New Zealand,East Asia & Pacific,high,Not classified
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",high,Not classified
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",lower-middle,Blend
+PAN,Panama,Latin America & Caribbean,high,IBRD
+PER,Peru,Latin America & Caribbean,upper-middle,IBRD
+PHL,Philippines,East Asia & Pacific,upper-middle,IBRD
+PLW,Palau,East Asia & Pacific,high,IBRD
+PNG,Papua New Guinea,East Asia & Pacific,lower-middle,Blend
+POL,Poland,Europe & Central Asia,high,IBRD
+PRI,Puerto Rico (US),Latin America & Caribbean,high,Not classified
+PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,low,Not classified
+PRT,Portugal,Europe & Central Asia,high,Not classified
+PRY,Paraguay,Latin America & Caribbean,upper-middle,IBRD
+PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",lower-middle,Not classified
+PYF,French Polynesia,East Asia & Pacific,high,Not classified
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",high,Not classified
+ROU,Romania,Europe & Central Asia,high,IBRD
+RUS,Russian Federation,Europe & Central Asia,high,IBRD
+RWA,Rwanda,Sub-Saharan Africa,low,IDA
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",high,Not classified
+SDN,Sudan,Sub-Saharan Africa,low,IDA
+SEN,Senegal,Sub-Saharan Africa,lower-middle,IDA
+SGP,Singapore,East Asia & Pacific,high,Not classified
+SLB,Solomon Islands,East Asia & Pacific,lower-middle,IDA
+SLE,Sierra Leone,Sub-Saharan Africa,low,IDA
+SLV,El Salvador,Latin America & Caribbean,upper-middle,IBRD
+SMR,San Marino,Europe & Central Asia,high,Not classified
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa,low,IDA
+SRB,Serbia,Europe & Central Asia,upper-middle,IBRD
+SSD,South Sudan,Sub-Saharan Africa,low,IDA
+STP,Sao Tome and Principe,Sub-Saharan Africa,lower-middle,IDA
+SUR,Suriname,Latin America & Caribbean,upper-middle,Blend
+SVK,Slovak Republic,Europe & Central Asia,high,Not classified
+SVN,Slovenia,Europe & Central Asia,high,Not classified
+SWE,Sweden,Europe & Central Asia,high,Not classified
+SWZ,Eswatini,Sub-Saharan Africa,lower-middle,Blend
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean,high,Not classified
+SYC,Seychelles,Sub-Saharan Africa,high,IBRD
+SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",low,IDA
+TCA,Turks and Caicos Islands,Latin America & Caribbean,high,Not classified
+TCD,Chad,Sub-Saharan Africa,low,IDA
+TGO,Togo,Sub-Saharan Africa,lower-middle,IDA
+THA,Thailand,East Asia & Pacific,upper-middle,IBRD
+TJK,Tajikistan,Europe & Central Asia,lower-middle,IDA
+TKM,Turkmenistan,Europe & Central Asia,upper-middle,IBRD
+TLS,Timor-Leste,East Asia & Pacific,lower-middle,Blend
+TON,Tonga,East Asia & Pacific,upper-middle,IDA
+TTO,Trinidad and Tobago,Latin America & Caribbean,high,IBRD
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",lower-middle,IBRD
+TUR,Turkiye,Europe & Central Asia,upper-middle,IBRD
+TUV,Tuvalu,East Asia & Pacific,upper-middle,IDA
+TZA,Tanzania,Sub-Saharan Africa,lower-middle,IDA
+UGA,Uganda,Sub-Saharan Africa,low,IDA
+UKR,Ukraine,Europe & Central Asia,upper-middle,IBRD
+URY,Uruguay,Latin America & Caribbean,high,IBRD
+USA,United States,North America,high,Not classified
+UZB,Uzbekistan,Europe & Central Asia,lower-middle,Blend
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean,upper-middle,Blend
+VEN,"Venezuela, RB",Latin America & Caribbean,lower-middle,IBRD
+VGB,British Virgin Islands,Latin America & Caribbean,high,Not classified
+VIR,Virgin Islands (U.S.),Latin America & Caribbean,high,Not classified
+VNM,Viet Nam,East Asia & Pacific,upper-middle,IBRD
+VUT,Vanuatu,East Asia & Pacific,lower-middle,IDA
+WSM,Samoa,East Asia & Pacific,upper-middle,IDA
+XKX,Kosovo,Europe & Central Asia,upper-middle,IDA
+YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",low,IDA
+ZAF,South Africa,Sub-Saharan Africa,upper-middle,IBRD
+ZMB,Zambia,Sub-Saharan Africa,lower-middle,IDA
+ZWE,Zimbabwe,Sub-Saharan Africa,lower-middle,Blend
