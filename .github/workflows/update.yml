@@ -34,7 +34,6 @@ jobs:
       - name: Build CSVs
         run: python3 scripts/build.py
       - uses: datasets/datapressr/.github/actions/data-gate@main
-
       - name: Commit if the data changed
         env:
           GH_TOKEN: ${{ github.token }}
