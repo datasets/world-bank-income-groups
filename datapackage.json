@@ -1,7 +1,7 @@
 {
   "name": "world-bank-income-groups",
-  "title": "World Bank Income Groups",
-  "description": "The World Bank's low, lower-middle, upper-middle or high income group for every economy, every year since 1987. Low-income economies fell from 63 in 2002 to 25 now; high-income rose from 53 to 87.",
+  "title": "World Bank income groups by country",
+  "description": "The number of low-income economies has fallen from 66 in 2003 to 25, while high-income ones have more than doubled since 1989, to 87. The World Bank's income group (low, lower-middle, upper-middle or high) for every economy, every year since 1989, with the income thresholds between groups.",
   "status": "monitored",
   "keywords": [
     "world bank income groups",
@@ -352,8 +352,8 @@
   "views": [
     {
       "name": "economies-by-group",
-      "title": "Economies in each World Bank income group",
-      "description": "Number of economies in each World Bank income group, by fiscal year. High-income economies rose from 41 in 1989 to 87 in 2027, while low-income ones fell from a peak of 66 in 2003 to 25. Upper-middle income nearly doubled, from 30 to 59.",
+      "title": "High-income economies have more than doubled since 1989, to 87",
+      "description": "Number of economies in each World Bank income group, by fiscal year. Low-income economies fell from a peak of 66 in 2003 to 25; upper-middle income nearly doubled, from 30 to 59.",
       "resourceName": "economies-by-group",
       "specType": "plot",
       "spec": {
@@ -466,7 +466,7 @@
     },
     {
       "name": "moves-since-2000",
-      "title": "Economies that changed income group since 2000",
+      "title": "Half of all economies have moved up an income group since 2002; only three fell",
       "description": "Of 205 economies classified in both fiscal 2002 and 2027, 102 moved up at least one group and 100 stayed put. Only 3 fell: Lebanon, Syria and Venezuela. Fourteen jumped two groups or more, including Indonesia, Vietnam, Russia and Ukraine.",
       "resourceName": "moves-since-2000",
       "specType": "plot",
