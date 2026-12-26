@@ -4,10 +4,10 @@ The World Bank puts every economy into one of four income groups each year, on 1
 
 - **High income has doubled.** There were 41 high-income economies in fiscal 1989, 53 in 2002 and 87 in 2027.
 - **Low income has more than halved since its peak.** It peaked at 66 economies in fiscal 2003 and is 25 in 2027.
-- **Most of the world has moved up.** Of 205 economies classified in both fiscal 2002 and 2027, 102 are in a higher group, 100 are in the same one and 3 are lower: Lebanon, Syria and Venezuela.
+- **Half of all economies have moved up.** Of 205 economies classified in both fiscal 2002 and 2027, 102 are in a higher group, 100 are in the same one and 3 are lower: Lebanon, Syria and Venezuela.
 - **Fourteen jumped two groups or more since 2002,** among them Indonesia, Vietnam, Russia, Ukraine, Armenia, Azerbaijan, Georgia, Moldova and Mongolia.
 - **China was low income in 1989** and is upper-middle in 2027; India was low income in 2002 and is lower-middle in 2027.
-- **The high-income line keeps moving up.** The high-income line was GNI per capita above 6,000 dollars in fiscal 1989 and is above 14,375 dollars in 2027.
+- **The high-income line has more than doubled, with dips on the way.** It was GNI per capita above 6,000 dollars in fiscal 1989 and is above 14,375 dollars in 2027. It fell in some years, among them 2016 to 2019 and 2026.
 
 ## Data
 
