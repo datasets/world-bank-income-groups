@@ -1,4 +1,4 @@
-Of today's 87 high-income economies, only Guyana was ever classed as low income. The World Bank puts every economy into one of four income groups each year, on 1 July: low, lower-middle, upper-middle or high. This dataset has that group for every economy and fiscal year from 1989 (income data for 1987) to 2027 (income data for 2025), the GNI-per-capita thresholds between the groups, and each economy's current group, region and lending category. In 1989 there were 41 high-income economies; in 2027 there are 87.
+Of the 87 economies classed as high income in 2026, only one was ever low income: Guyana. The World Bank puts every economy into one of four income groups each year, on 1 July: low, lower-middle, upper-middle or high. This dataset has that group for every economy and fiscal year from 1989 (income data for 1987) to 2027 (income data for 2025), the GNI-per-capita thresholds between the groups, and each economy's current group, region and lending category. In 1989 there were 41 high-income economies; in 2027 there are 87.
 
 ## What stands out
 
