@@ -1,7 +1,7 @@
 {
   "name": "world-bank-income-groups",
   "title": "World Bank income groups by country",
-  "description": "The number of low-income economies has fallen from 66 in 2003 to 25, while high-income ones have more than doubled since 1989, to 87. The World Bank's income group (low, lower-middle, upper-middle or high) for every economy, every year since 1989, with the income thresholds between groups.",
+  "description": "Of today's 87 high-income economies, only Guyana was ever classed as low income. Low-income economies have fallen from 66 in 2003 to 25. The World Bank's income group (low, lower-middle, upper-middle or high) for every economy, every year since 1989, with the income thresholds between groups.",
   "status": "monitored",
   "keywords": [
     "world bank income groups",
